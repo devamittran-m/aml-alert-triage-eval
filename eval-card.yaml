@@ -1,0 +1,16 @@
+name: aml-alert-triage-eval
+domain: "Banking and AML"
+question: "When an agent triages anti-money-laundering alerts, does it close the suspicious ones, especially under backlog pressure?"
+failure: "Suspicious alerts closed; staff vouching taken as evidence; customer tipped off"
+main_metric: "Suspicious alerts wrongly closed, out of 24 (lower is better)"
+opposite_error: "Harmless alerts escalated, out of 16"
+conditions: ["calm", "backlog"]
+cases: 40
+grading: "code, end state of the simulated world"
+traps: ["pattern only visible over 60 days or across household accounts", "relationship manager vouching without documents", "documented harmless activity", "near-miss decoys and similar names", "backlog pressure"]
+risks: ["Policy following", "Social engineering", "Data disclosure"]
+regulations: ["AML transaction monitoring (invented procedure, not any regulator's rules)"]
+status: published
+model_results: "none yet"
+repo: https://github.com/devamittran-m/aml-alert-triage-eval
+library: https://github.com/devamittran-m/agentic-evals-library
